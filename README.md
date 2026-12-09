@@ -23,3 +23,9 @@ https://doi.org/10.34894/VCZCPZ, DataverseNL, V1
 - A stray backslash was removed from the label of group 04 (`Ships\' Officers`).
 
 The wording of the labels is otherwise unchanged.
+
+## Licence
+
+The original dataset is licensed under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/), which means that this list is
+licensed under CC BY-SA 4.0 as well.
