@@ -1,2 +1,25 @@
-# HISCO-lookups
-Lookup table of the 77 two-digit minor groups of HISCO (Historical International Standard Classification of Occupations) with their labels, extracted from the HISCO dataset by Van Leeuwen, Maas and Miles (2026).
+# HISCO minor group labels
+
+`0_HISCO_minor_group_labels_lookup.xlsx` lists the 77 two-digit (minor group) codes of the
+Historical International Standard Classification of Occupations (HISCO) with their labels.
+
+| Column | Content |
+|---|---|
+| `hisco_two_digits` | First two digits of the five-digit HISCO code, stored as a number (1 stands for 01) |
+| `hisco_minor_label` | Code and label of the minor group |
+
+## Source
+
+The list is an extract of the file `hisco_45_full_03.csv` from:
+
+Van Leeuwen, Marco H.D.; Maas, Ineke; Miles, Andrew, 2026, "HISCO",
+https://doi.org/10.34894/VCZCPZ, DataverseNL, V1
+
+## Changes
+
+- Reduced to the distinct combinations of the columns `hisco_1_id`, `hisco_2_id` and `label2`.
+- The two-digit code was placed in front of each label. Codes that share one label
+  (02 and 03, 06 and 07) carry both codes in front of it.
+- A stray backslash was removed from the label of group 04 (`Ships\' Officers`).
+
+The wording of the labels is otherwise unchanged.
