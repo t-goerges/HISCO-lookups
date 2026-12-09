@@ -1,6 +1,6 @@
 # HISCO minor group labels
 
-`HISCO_minor_group_labels_lookup.xlsx` lists the 77 two-digit (minor group) codes of the
+`HISCO_minor_group_labels_lookup.csv` lists the 77 two-digit (minor group) codes of the
 Historical International Standard Classification of Occupations (HISCO) with their labels.
 
 | Column | Content |
