@@ -1,0 +1,300 @@
+hisco_three_digits,hisco_unit_label
+11,011: Chemists
+12,012: Physicists
+13,013: Physical Scientists Not Elsewhere Classified
+14,014: Physical Science Technicians
+20,"020: Engineers, Specialisation Unknown"
+21,021: Architects and Town Planners
+22,022: Civil Engineers
+23,023: Electrical and Electronics Engineers
+24,024: Mechanical Engineers
+25,025: Chemical Engineers
+26,026: Metallurgists
+27,027: Mining Engineers
+28,028: Industrial Engineers
+29,029: Engineers Not Elsewhere Classified
+30,030: Surveyors
+31,031: Draughtsmen
+32,"032: Technicians, Specialisation Unknown"
+33,033: Civil Engineering Technicians
+34,034: Electrical and Electronics Engineering Technicians
+35,035: Mechanical Engineering Technicians
+36,036: Chemical Engineering Technicians
+37,037: Metallurgical Technicians
+38,038: Mining Technicians
+39,039: Engineering Technicians Not Elsewhere Classified
+41,"041: Aircraft Pilots, Navigators and Flight Engineers"
+42,042: Ships' Deck Officers and Pilots
+43,043: Ships' Engineers
+51,"051: Biologists, Zoologists and Related Scientists"
+52,"052: Bacteriologists, Pharmacologists and Related Scientists"
+53,053: Agronomists and Related Scientists
+54,054: Life Sciences Technicians
+61,061: Medical Doctors
+62,062: Medical Assistants
+63,063: Dentists
+64,064: Dental Assistants
+65,065: Veterinarians
+66,066: Veterinary Assistants
+67,067: Pharmacists
+68,068: Pharmaceutical Assistants
+69,069: Dietitians and Public Health Nutritionists
+71,071: Professional Nurses
+72,072: Nursing Personnel Not Elsewhere Classified
+73,073: Professional Midwives
+74,074: Midwifery Personnel Not Elsewhere Classified
+75,075: Optometrists and Opticians
+76,076: Physiotherapists and Occupational Therapists
+77,077: Medical X-Ray Technicians
+79,"079: Medical, Dental, Veterinary and Related Workers Not Elsewhere Classified"
+81,081: Statistician
+82,082: Mathematicians and Actuaries
+83,083: Systems Analysts
+84,084: Statistical and Mathematical Technicians
+90,090: Economists
+110,110: Accountants
+120,"120: Jurists, Specialization Unknown"
+121,121: Lawyers
+122,122: Judges
+123,123: Notaries
+124,124: Solicitors
+129,129: Jurists Not Elsewhere Classified
+130,"130: Teachers, Level and Subject Unknown"
+131,131: University and Higher Education Teachers
+132,132: Secondary Education Teachers
+133,133: Primary Education Teachers
+134,134: Pre-Primary Education Teachers
+135,135: Special Education Teachers
+139,139: Teachers Not Elsewhere Classified
+141,141: Ministers of Religion and Related Members of Religious Orders
+149,149: Workers in Religion Not Elsewhere Classified
+151,151: Authors and Critics
+159,"159: Authors, Journalists and Related Writers Not Elsewhere Classified"
+160,"160: Sculptors, Painters, Photographers and Related Creative Artists, Specialisation Unknown"
+161,"161: Sculptors, Painters and Related Artists"
+162,162: Commercial Artists and Designers
+163,163: Photographers and Cameramen
+170,"170: Composers and Performing Artists, Specialisation Unknown"
+171,"171: Composers, Musicians and Singers"
+172,172: Choreographers and Dancers
+173,173: Actors and Stage Directors
+174,"174: Producers, Performing Arts"
+175,175: Circus Performers
+179,179: Performing Artists Not Elsewhere Classified
+180,"180: Athletes, Sportsmen and Related Workers"
+191,"191: Librarians, Archivists and Curators"
+192,"192: Sociologists, Anthropologists and Related Scientists"
+193,193: Social Workers
+194,194: Personnel and Occupational Specialists
+195,"195: Philologists, Translators and Interpreters"
+199,"199: Other Professional, Technical and Related Workers"
+201,201: Legislative Officials
+202,202: Government Administrators
+210,"210: Managers, Specialisation Unknown"
+211,211: General Managers
+212,212: Production Managers
+213,213: Sales Managers
+214,214: Managers (Catering and Lodging Services)
+219,219: Managers Not Elsewhere Classified
+220,"220: Supervisors, Foremen and Inspectors, Specialisation Unknown"
+221,221: Clerical supervisors
+222,222: Transport and Communications Supervisors
+223,223: Sales Supervisors
+224,224: Housekeeping and Related Service Supervisors
+225,225: Farm Supervisors
+226,226: Production Supervisors and General Foremen
+300,"300: Clerical and Related Workers, Specialisation Unknown"
+310,310: Government Executive Officials
+321,"321: Stenographers, Typists and Teletypists"
+322,322: Card- and Tape-Punching Machine Operators
+331,331: Bookkeepers and Cashiers
+339,"339: Bookkeepers, Cashiers and Related Workers Not Elsewhere Classified"
+341,341: Bookkeeping and Calculating Machine Operators
+342,342: Automatic Data-Processing Machine Operators
+360,360: Transport Conductors
+370,370: Mail Distribution Clerks
+380,380: Telephone and Telegraph Operators
+391,391: Stock Clerks
+392,392: Material and Production Planning Clerks
+393,393: Correspondence and Reporting Clerks
+394,394: Receptionists and Travel Agency Clerks
+395,395: Library and Filing Clerks
+399,399: Clerks Not Elsewhere Classified
+410,410: Working Proprietors (Wholesale and Retail Trade)
+422,422: Buyers
+431,431: Technical Salesmen and Service Advisers
+432,432: Commercial Travellers and Manufacturers Agents
+440,"440: Insurance, Real Estate, Securities and Business Services Salesmen and Auctioneers, Specialisation Unknown"
+441,"441: Insurance, Real Estate and Securities Salesmen"
+442,442: Business Services Salesmen
+443,443: Auctioneers
+451,"451: Salesmen, Shop Assistants and Demonstrators"
+452,"452: Street Vendors, Canvassers and News Vendors"
+490,490: Sales Workers Not Elsewhere Classified
+510,"510: Working Proprietors (Catering, Lodging and Leisure Services)"
+531,531: Cooks
+532,"532: Waiters, Bartenders and Related Workers"
+540,540: Maids and Related Housekeeping Service Workers Not Elsewhere Classified
+551,551: Building Caretakers
+552,"552: Charworkers, Cleaners and Related Workers"
+560,"560: Launderers, Dry-Cleaners and Pressers"
+570,"570: Hairdressers, Barbers, Beauticians and Related Workers"
+581,581: Fire-Fighters
+582,582: Policemen and Detectives
+583,583: Military
+589,589: Protective Service Workers Not Elsewhere Classified
+591,591: Guides
+592,592: Undertakers and Embalmers
+599,599: Other Service Workers
+611,611: General Farmers
+612,612: Specialised Farmers
+621,621: General Farm Workers
+622,622: Field Crop and Vegetable Farm Workers
+623,"623: Orchard, Vineyard and Related Tree and Shrub Crop Workers"
+624,624: Livestock Workers
+625,625: Dairy Farm Workers
+626,626: Poultry Farm Workers
+627,627: Nursery Workers and Gardeners
+628,628: Farm Machinery Operators
+629,629: Agricultural and Animal Husbandry Workers Not Elsewhere Classified
+631,631: Loggers
+632,632: Forestry Workers (except Logging)
+641,641: Fishermen
+649,"649: Fishermen, Hunters and Related Workers Not Elsewhere Classified"
+711,711: Miners and Quarrymen
+712,712: Mineral and Stone Treaters
+713,"713: Well-Drillers, Borers and Related Workers"
+720,"720: Metal Processors, Specialisation Unknown"
+721,"721: Metal Smelting, Converting and Refining Furnacemen"
+722,722: Metal Rolling-Mill Workers
+723,723: Metal Melters and Reheater
+724,724: Metal Casters
+725,725: Metal Moulders and Coremakers
+726,"726: Metal Annealers, Temperers and Case-Hardeners"
+727,727: Metal Drawers and Extruders
+728,728: Metal Platers and Coaters
+729,729: Metal Processors Not Elsewhere Classified
+731,731: Wood Treaters
+732,"732: Sawyers, Plywood Makers and Related Wood-Processing Workers"
+733,733: Paper Pulp Preparers
+734,734: Paper Makers
+741,"741: Crushers, Grinders and Mixers"
+742,"742: Cookers, Roasters and Related Heat Treaters"
+743,743: Filter and Separator Operators
+744,744: Still and Reactor Operators
+745,745: Petroleum-Refining Workers
+749,749: Chemical Processors and Related Workers Not Elsewhere Classified
+750,"750: Spinners, Weavers, Knitters, Dyers and Related Workers, Specialisation Unknown"
+751,751: Fibre Preparers
+752,752: Spinners and Winders
+753,753: Weaving-and Knitting-Machine Setters and Pattern-Card Preparers
+754,754: Weavers and Related Workers
+755,755: Knitters
+756,"756: Bleachers, Dyers and Textile Product Finishers"
+757,757: Rope Makers
+759,"759: Spinners, Weavers, Knitters, Dyers and Related Workers Not Elsewhere Classified"
+761,761: Tanners and Fellmongers
+762,762: Pelt Dressers
+771,771: Grain Millers and Related Workers
+772,772: Sugar Processors and Refiners
+773,773: Butchers and Meat Preparers
+774,774: Food Preservers
+775,775: Dairy Product Processors
+776,"776: Bakers, Pastry Cooks and Confectionery Makers"
+777,"777: Tea, Coffee and Cocoa Preparers"
+778,"778: Brewers, Wine and Beverage Makers"
+779,779: Food and Beverage Processors Not Elsewhere Classified
+781,781: Tobacco Preparers
+782,782: Cigar Makers
+783,783: Cigarette Makers
+789,789: Tobacco Preparers and Tobacco Product Makers Not Elsewhere Classified
+791,791: Tailors and Dressmakers
+792,792: Fur Tailors and Related Workers
+793,793: Milliners and Hat Makers
+794,794: Pattern Makers and Cutters
+795,795: Sewers and Embroiderers
+796,796: Upholsterers and Related Workers
+799,"799: Tailors, Dressmakers, Sewers, Upholsterers and Related Workers Not Elsewhere Classified"
+801,801: Shoemakers and Shoe Repairers
+802,"802: Shoe Cutters, Lasters, Sewers, and Related Workers"
+803,803: Leather Goods Makers
+810,"810: Woodworkers, Specialisation Unknown"
+811,811: Cabinetmakers
+812,812: Woodworkers
+819,819: Cabinetmakers and Related Woodworkers Not Elsewhere Classified
+820,820: Stone Cutters and Carvers
+830,"830: Blacksmiths, Toolmakers and Machine-Tool Operators, Specialisation Unknown"
+831,"831: Blacksmiths, Hammersmiths and Forging-Press Operators"
+832,"832: Toolmakers, Metal Pattern Makers and Metal Markers"
+833,833: Machine-Tool Setter-Operators
+834,834: Machine-Tool Operators
+835,"835: Metal Grinders, Polishers and Tool Sharpeners"
+839,"839: Blacksmiths, Toolmakers and Machine-Tool Operators Not Elsewhere Classified"
+841,841: Machinery Fitters and Machine Assemblers
+842,"842: Watch, Clock and Precision Instrument Makers"
+843,843: Motor -Vehicle Mechanics
+844,844: Aircraft Engine Mechanics
+849,"849: Machinery Fitters, Machine Assemblers and Precision Instrument Makers (except Electrical) Not Elsewhere Classified"
+851,851: Electrical Fitters
+852,852: Electronics Fitters
+853,853: Electrical and Electronic Equipment Assemblers
+854,854: Radio and Television Repairmen
+855,855: Electrical Wiremen
+856,856: Telephone and Telegraph Installers
+857,857: Electric Linemen and Cable Jointers
+859,859: Electrical Fitters and Related Electrical and Electronics Workers Not Elsewhere Classified
+861,861: Broadcasting Station Operators
+862,862: Sound-Equipment Operators and Cinema Projectionists
+871,871: Plumbers and Pipe Fitters
+872,872: Welders and Flame Cutters
+873,873: Sheet-Metal Workers
+874,874: Structural Metal Preparers and Erectors
+880,880: Jewellery and Precious Metal Workers
+891,"891: Glass Formers, Cutters, Grinders and Finishers"
+892,892: Potters and Related Clay and Abrasive Formers
+893,893: Glass and Ceramics Kilnmen
+894,894: Glass Engravers and Etchers
+895,895: Glass and Ceramics Painters and Decorators
+899,"899: Glass Formers, Potters and Related Workers Not Elsewhere Classified"
+901,901: Rubber and Plastics Product Makers (except Tire Makers and Tire Vulcanisers)
+902,902: Tire Makers and Vulcanisers
+910,910: Paper and Paperboard Products Makers
+920,920: Workers in Graphical Arts
+921,921: Compositors and Type-Setters
+922,922: Printing Pressmen
+923,923: Stereotypers and Electrotypers
+924,924: Printing Engravers (except Photo-Engravers)
+925,925: Photo-Engravers
+926,926: Bookbinders and Related Workers
+927,927: Photographic Dark-Room Workers
+929,929: Printers and Related Workers Not Elsewhere Classified
+931,"931: Painters, Construction"
+939,939: Painters Not Elsewhere Classified
+941,941: Musical Instrument Makers and Tuners
+942,942: Basketry Weavers and Brush Makers
+943,943: Non-Metallic Mineral Product Makers
+949,949: Other Production and Related Workers
+950,"950: Construction Workers, Specialisation Unknown"
+951,"951: Bricklayers, Stonemasons and Tile Setters"
+952,"952: Reinforced Concreters, Cement Finishers and Terazzo Workers"
+953,953: Roofers
+954,"954: Carpenters, Joiners and Parquetry Workers"
+955,955: Plasterers
+956,956: Insulators
+957,957: Glaziers
+959,959: Construction Workers Not Elsewhere Classified
+961,961: Power-Generating Machinery Operators
+969,969: Stationary Engine and Related Equipment Operators Not Elsewhere Classified
+971,971: Dockers and Freight Handlers
+972,972: Riggers and Cable Splicers
+973,973: Crane and Hoist Operators
+974,974: Excavators
+979,979: Material Handling Equipment Operators Not Elsewhere Classified
+981,"981: Ships' Deck Ratings, Barge Crews and Boatmen"
+982,982: Ships' Engine-Room Ratings
+983,983: Railway Engine-Drivers and Firemen
+984,"984: Railway Brakemen, Signalmen and Shunters"
+985,985: Motor-Vehicle Drivers
+986,986: Animal and Animal-Drawn Vehicle Drivers
+989,989: Transport Equipment Operators Not Elsewhere Classified
+999,999: Workers Not Elsewhere Classified
